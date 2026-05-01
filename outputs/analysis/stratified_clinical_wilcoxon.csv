@@ -1,0 +1,13 @@
+size_bin,model_a,model_b,n_paired,statistic,p_value
+C1 [d<3 mm],Covariant,U-Net,216,516.5000,0.990994
+C1 [d<3 mm],Covariant,Scattering J=1,216,411.5000,0.805513
+C1 [d<3 mm],Covariant,Scattering J=2,216,254.0000,0.00818324
+C2 [3-6 mm],Covariant,U-Net,790,38535.0000,0.447132
+C2 [3-6 mm],Covariant,Scattering J=1,790,36248.5000,0.081029
+C2 [3-6 mm],Covariant,Scattering J=2,790,30058.5000,3.69982e-11
+C3 [6-10 mm],Covariant,U-Net,424,23044.5000,0.0633637
+C3 [6-10 mm],Covariant,Scattering J=1,424,24682.0000,0.154142
+C3 [6-10 mm],Covariant,Scattering J=2,424,17495.5000,3.6471e-10
+C4 [>=10 mm],Covariant,U-Net,484,34868.0000,0.594198
+C4 [>=10 mm],Covariant,Scattering J=1,484,34926.5000,0.270108
+C4 [>=10 mm],Covariant,Scattering J=2,484,21726.0000,4.98936e-15
