@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local agent/private state
+.claude/
+
+# Data is not committed to the submission repo.
+data/
+
+# Runtime caches
+.balance_cache_*.pkl
+*.log
+*.err
+
+# Keep final outputs/results tracked when explicitly added, but ignore ad-hoc prediction dumps.
+outputs/predictions/
